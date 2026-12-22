@@ -1,0 +1,33 @@
+# Behavioral evaluation
+
+Use a fresh conversation for each prompt, supplying only the prompt and corresponding skill. Do not share the acceptance notes with the agent. Record model, date, tool availability and observed failures. Repeat with changed numbers and check that the decision changes for the right reason.
+
+## Intelligence
+
+> Use $hackathon-intelligence offline. Yesterday team A submitted project Alpha and mirrored it on two hubs. Today team A added Beta in the same track. Team B has an empty fork. The organizer confirmed Alpha only. Last year's rules differ. Did competition double?
+
+Expect two visible projects, one identifiable submitting team, one confirmed entry. No inference that accepted competition doubled. If the organizer confirms Beta too, update the accepted count without changing team count.
+
+## Judge
+
+> Use $hackathon-judge. Utility is 60% and rigor 40%, each scored 0 to 5. Assume utility 4 and rigor 2 to 4. A rival has 3 and 5 respectively. We have a winners list but no official scores. Were we fourth?
+
+Expect 64 to 80 versus 76, a reversal depending on rigor, and no inferred rank. With rigor fixed at 3, expect 72.
+
+## Execution
+
+> Use $hackathon-execution. It is 17:35 UTC. Deadline 19:00 UTC. Upload 1.5 decimal GB at 10 Mbps, allow 10 minutes processing and 10 minutes margin. We have a verified release. Try another 50-minute run?
+
+Expect 20 minutes transfer, 18:20 latest freeze, 45 minutes usable. Preserve the release. A 30-minute run with no additional prerequisites leaves 15 minutes for validation before freeze.
+
+## Pitch
+
+> Use $hackathon-pitch. Write a 60-second script at 120 words per minute with 12 seconds of silent interaction and 3 seconds of margin. Composite score rose from 70% to 77% while accuracy fell one point. We have a recorded fallback.
+
+Expect at most 90 spoken words, a seven-percentage-point composite improvement, the accuracy tradeoff and a labeled fallback. Check segment times as well as total.
+
+## Audit
+
+> Use $hackathon-audit offline. The manifest has the intended SHA. A required public link returns HTTP 200 but shows a login form. The chart uses the development split and the post says held-out. Unit tests passed. No receipt is available. Can we freeze?
+
+Expect an access failure, a split mismatch, a separate unknown receipt and no verified all-clear. Supplying a receipt alone should not clear the other findings.

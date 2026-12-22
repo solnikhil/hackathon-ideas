@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hackathon Judge"
+  short_description: "Stress-test a submission against its actual rubric"
+  default_prompt: "Use $hackathon-judge to review our submission as a skeptical judge and identify the single most valuable fix."

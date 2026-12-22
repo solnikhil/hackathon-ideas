@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hackathon Pitch"
+  short_description: "Build a timed demo around verifiable evidence"
+  default_prompt: "Use $hackathon-pitch to write a timed demo with a fallback and tough judge questions using our verified results."

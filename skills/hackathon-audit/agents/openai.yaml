@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hackathon Audit"
+  short_description: "Verify rules, claims, artifacts and submission state"
+  default_prompt: "Use $hackathon-audit to audit our exact submission revision and report blockers, unverified items and freeze readiness."

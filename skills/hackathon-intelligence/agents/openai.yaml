@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hackathon Intelligence"
+  short_description: "Compare real entries and find defensible openings"
+  default_prompt: "Use $hackathon-intelligence to compare our project with the closest public entries and identify what could change our strategy."

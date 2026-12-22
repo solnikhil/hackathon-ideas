@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hackathon Execution"
+  short_description: "Plan the critical path and decide when to pivot"
+  default_prompt: "Use $hackathon-execution to turn the event deadline and our constraints into a build plan with decision checkpoints."
