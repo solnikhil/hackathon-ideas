@@ -1,10 +1,10 @@
-"""Check recursive discovery or export all six skills to a separate flat directory."""
+"""Check recursive discovery or export all eight skills to a separate flat directory."""
 from argparse import ArgumentParser
 from pathlib import Path
 from shutil import copyfile
 
 ROOT = Path(__file__).resolve().parent
-NAMES = ("intelligence", "judge", "execution", "pitch", "audit")
+NAMES = ("domain-immersion", "problem-discovery", *("hackathon-" + n for n in ("intelligence", "judge", "execution", "pitch", "audit")))
 
 
 def install(destination):
@@ -12,9 +12,9 @@ def install(destination):
     if destination == ROOT.parent or ROOT in (destination, *destination.parents):
         raise SystemExit("Choose a separate skills directory outside the checkout and its parent.")
     pending = []
-    for name in ("ideas", *NAMES):
-        source = ROOT if name == "ideas" else ROOT / "skills" / ("hackathon-" + name)
-        target = destination / ("hackathon-" + name)
+    for name in ("hackathon-ideas", *NAMES):
+        source = ROOT if name == "hackathon-ideas" else ROOT / "skills" / name
+        target = destination / name
         if target.is_symlink() or getattr(target, "is_junction", lambda: False)():
             raise SystemExit(f"Refusing linked destination {target}")
         files = [Path("SKILL.md"), Path("agents/openai.yaml")]
@@ -44,7 +44,7 @@ if __name__ == "__main__":
         install(dest.expanduser())
     else:
         for name in NAMES:
-            sibling = ROOT.parent / ("hackathon-" + name)
+            sibling = ROOT.parent / name
             if sibling.exists():
                 print(f"Possible duplicate, review before moving: {sibling}")
         print("Recursive discovery uses this checkout directly. No files copied.")

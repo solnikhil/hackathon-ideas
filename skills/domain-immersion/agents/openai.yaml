@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Immersion"
+  short_description: "Learn a field through a real task and its failure modes"
+  default_prompt: "Use $domain-immersion to teach me the field through a familiar workflow and a small baseline experiment."

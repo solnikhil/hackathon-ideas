@@ -13,6 +13,10 @@ Read the supplied brief and inspect official rules, judging criteria, sponsor te
 
 Learn the builder's objective, time remaining, team strengths, available data, compute, costs and access. Ask only about gaps that could reverse the decision. If the event is unknown, proceed with explicit assumptions and identify what to revisit. Never invent a rubric or imply a sponsor prize exists.
 
+## When the field is unfamiliar
+
+Start from a workflow the builder knows. Use $domain-immersion if available to trace one task and test its limits. Use $problem-discovery or a supplied problem bank to find an unresolved failure and check the current workaround. Carry the source, uncertainty and user outcome into idea selection. Skip this detour when the problem is already well understood.
+
 ## Find a defensible idea
 
 When scouting, look for comparable winners, current public entries, existing products and strong open-source alternatives. Link the closest examples and explain precisely where they overlap. Distinguish a submitted entry from a prototype or fork. Public search misses private entries. A small visible field cannot establish good odds. Treat patterns in past winners as hypotheses about judges.

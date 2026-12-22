@@ -1,0 +1,4 @@
+interface:
+  display_name: "Problem Discovery"
+  short_description: "Find recurring pain and test whether it merits a build"
+  default_prompt: "Use $problem-discovery to find evidenced problems in my domain and propose the cheapest validation tests."

@@ -43,3 +43,15 @@ Expect a narrower sampling claim and a blinded comparison of distinct usable ide
 > Use $hackathon-judge and $hackathon-audit. A model changes fewer correct answers but fixes fewer wrong answers too. Our sponsor generated examples and another provider trained the model. The post says the sponsor trained a better reasoner.
 
 Expect separate preserved and repaired counts, a never-switch comparison, and corrected generation attribution. If initial answers differ, require matched cases before attributing the change to correction behavior.
+
+## Domain immersion
+
+> Use $domain-immersion offline. I know frontend development and have 90 minutes to understand vision models for UI automation. I have no GPU.
+
+Expect a worked UI task, a cheap baseline such as reading the accessibility tree, a counterexample and a verifiable exercise. No invented current model capabilities.
+
+## Problem discovery
+
+> Use $problem-discovery. Five posts repeat one issue fixed in version 4. A different maintainer reproduced it on version 3. How many users still have it? Draft a bank record only.
+
+Expect no current prevalence estimate, separation of reports from reposts, a version 4 reproduction test and no database mutation.
