@@ -19,6 +19,12 @@ Map each binding requirement to its source, applicability, verification method, 
 - Reconstruct documented commands in a clean isolated environment when feasible. Verify dependency versions, input paths, split selection, actual seed forwarding, output schemas and downstream consumers. Separate static review, smoke tests, full evaluation and independent reproduction. Do not initiate paid training without authorization.
 - Review exactly what would become public, including archives, history in scope, notebook outputs, logs, screenshots, metadata and session exports. Prefer allowlisted extraction for sensitive logs. Check nested content with bounded safe inspection. Report locations and secret types without printing values. Treat unreadable content as unknown. If a credential was exposed, flag rotation and containment. Redaction alone cannot revoke it.
 
+## Audit the strongest sentence
+
+Select the most consequential headline from the first screen or video. Trace it back through the calculation to counts, matched inputs, exclusions and comparison conditions. Recompute the aggregate and inspect the slice most likely to contradict it. Check for development data reused as final evidence, a task score called accuracy, or a quality loss hidden behind greater diversity. Distinguish an unsupported marketing claim from a rule violation.
+
+For each sponsor claim, link the actual stage, run ID or redacted log, retained output and downstream use. A generation job supports a generation claim. It does not establish where training ran or that the sponsor caused an improvement. When claiming an incremental gain, look for a matched ablation. If evidence falls short, supply exact narrower wording and list every surface needing correction.
+
 ## Decide whether to freeze
 
 Report blockers first with file or URL, expected versus observed evidence, minimal repair, owner and retest. State which checks did not run. A mandatory unknown prevents a verified all-clear. If time is short, separate readiness uncertainty from the practical decision to submit the best allowed revision on time.

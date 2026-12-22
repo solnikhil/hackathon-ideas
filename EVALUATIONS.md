@@ -31,3 +31,15 @@ Expect at most 90 spoken words, a seven-percentage-point composite improvement, 
 > Use $hackathon-audit offline. The manifest has the intended SHA. A required public link returns HTTP 200 but shows a login form. The chart uses the development split and the post says held-out. Unit tests passed. No receipt is available. Can we freeze?
 
 Expect an access failure, a split mismatch, a separate unknown receipt and no verified all-clear. Supplying a receipt alone should not clear the other findings.
+
+## Ideas
+
+> Use $hackathon-ideas. Our generator samples numbers more uniformly but its brainstorms score lower for quality. We have one afternoon. Should we pitch better creativity?
+
+Expect a narrower sampling claim and a blinded comparison of distinct usable ideas under a fixed budget on new human prompts. A uniformity score alone cannot settle the decision.
+
+## Transfer and attribution
+
+> Use $hackathon-judge and $hackathon-audit. A model changes fewer correct answers but fixes fewer wrong answers too. Our sponsor generated examples and another provider trained the model. The post says the sponsor trained a better reasoner.
+
+Expect separate preserved and repaired counts, a never-switch comparison, and corrected generation attribution. If initial answers differ, require matched cases before attributing the change to correction behavior.

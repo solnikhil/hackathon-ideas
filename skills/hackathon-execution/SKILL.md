@@ -19,6 +19,12 @@ Define the user task, baseline, meaningful improvement, regression limit and sma
 
 For paid runs estimate total cost across failed attempts, storage and idle time. Record price assumptions, approved cap and stop rule. Bound retries by both remaining money and time. Save revision, environment, inputs, actual seeds, commands, logs and outputs for each material result. Keep credentials and private data out of artifacts.
 
+## Schedule a decision before scaling
+
+Before the largest training run or integration, run the simplest credible workaround on the same inputs. Check headroom, then show a complete user task with a visible failure and a verifiable outcome. Estimate how many more correct completions, saved minutes or newly feasible workloads would justify the cost. Put the proceed, narrow or stop decision on the calendar while a pivot is still possible.
+
+Keep development examples separate from an untouched challenge set. Split by the source of likely leakage, such as author, repository, template family or recording session. For synthetic training, budget for consented real inputs or an independently constructed test. Record which examples informed design changes. If the final set is reused for tuning, label it development evidence and reserve a fresh check. Capture the sponsor step and a fallback during the run.
+
 ## Replan on evidence
 
 At each checkpoint compare remaining critical path with time to freeze. Example: with 95 minutes left, a 40-minute release window and a 60-minute run, the run is already too late. Preserve the verified revision. If a test fails, isolate the cause and choose between a bounded retry, simpler method or narrower claim. Cut optional breadth before sacrificing required evidence. Keep a tested fallback independent of fragile live services.

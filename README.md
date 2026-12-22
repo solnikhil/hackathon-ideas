@@ -13,23 +13,23 @@ Six independent agent skills for going from an event brief to a verified submiss
 
 ## Install all six
 
-Clone the original skill into your personal skills directory. The included Python 3.9+ installer copies the other five into sibling folders. It skips identical copies and stops before replacing a different local version. No packages or API keys are required for installation.
+For Codex with recursive skill discovery, clone once. All six skills live in this checkout.
 
-### Windows PowerShell
+**Windows PowerShell**
 
 ```powershell
 git clone https://github.com/solnikhil/hackathon-ideas.git "$HOME/.agents/skills/hackathon-ideas"
-python "$HOME/.agents/skills/hackathon-ideas/install.py"
 ```
 
-### macOS or Linux
+**macOS or Linux**
 
 ```sh
 git clone https://github.com/solnikhil/hackathon-ideas.git ~/.agents/skills/hackathon-ideas
-python3 ~/.agents/skills/hackathon-ideas/install.py
 ```
 
-**Already cloned the original skill?** Run `git pull --ff-only` in that checkout instead of cloning again, then run the Python command above. Start a fresh agent session. To install only one skill, copy its folder from [skills](skills) into your client's skills directory. The original ideas skill remains at the repository root.
+Start a fresh session. To update, run `git pull --ff-only` inside the checkout. If you ran the original installer, run `python install.py` there to list possible duplicate sibling folders. Compare those with the corresponding folders under `skills/`, preserve any edits and move obsolete copies outside the discovery tree.
+
+For clients requiring a flat directory, clone outside the discovery tree and run `python install.py --dest PATH_TO_SKILLS` with Python 3.9+. This exports all six skills, skips identical files and refuses to overwrite differing copies. To install one skill, copy its SKILL.md and agents directory only.
 
 ## Using the toolkit
 

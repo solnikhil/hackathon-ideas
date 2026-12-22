@@ -21,6 +21,12 @@ Trace the central claim to raw evidence. Check denominator, exclusions, variance
 
 Compare to the strongest simple alternative and a relevant last-place prize winner if available. Draft the strongest rejection in one sentence, then look for evidence that refutes it. If results are known, distinguish confirmed outcomes from hindsight. A winners list without individual scores cannot tell how close a loss was. Identify what feedback to request.
 
+## Separate the capability from the headline
+
+Write three lines for the decisive claim: what was measured, what the team concludes, and what else could explain it. Test the alternative against paired cases. An assistant that resists correction may simply never switch. Hold the initial answer fixed, vary correction validity and separately count correct answers lost and errors repaired. A high refusal rate can conceal useful actions blocked.
+
+Ask what decision a real user can now make differently. For a synthetic benchmark, separate within-generator improvements from transfer to new sources and actual users. For sponsor credit, distinguish a documented pilot from a dependency of the evaluated workflow. Classify the biggest gap as missing capability, missing evidence or buried evidence. Recommend building, testing or surfacing it respectively. Do not prescribe presentation polish for a failed test.
+
 ## Return a verdict
 
 Give a decision per eligible prize, confidence, and the decisive evidence. Rank fixes by likely rubric improvement, effort, regression risk and time left. Specify a verification test and a stopping condition for the top fix. If the issue is presentation, show what to surface. If the evidence undermines the claim, recommend a narrower claim or a new test. Respect a frozen submission.

@@ -21,6 +21,12 @@ Give exact labels, units, sample sizes and split names where they affect interpr
 
 For timed delivery, budget the hard cap across narration, silent actions, latency, transitions and margin. Use a measured speaking rate if available, otherwise label the assumed rate. Count spoken words only. Check each segment and total aloud or estimate seconds as words times 60 divided by words per minute. Cut lines until the schedule fits. Identify the line to skip if running late. Give timestamps, narration and screen cues. Avoid tiny text, color-only meaning and uncaptained critical audio.
 
+## Check what a stranger can repeat
+
+When the format permits, make the first 30 seconds stand alone. Show one input, the existing method failing, the changed outcome and a visible check. For example, show two agents reporting completion, then open the underlying record to reveal the missing export. Label a staged fault. Keep an expensive run off the critical path by showing a reproducible saved artifact when permitted.
+
+Translate a proxy into a user benefit only if measured. A shorter answer does not prove lower end-to-end cost. A simulated time saving is still simulated. If a reviewer is available, ask them to restate the user, change and proof without prompting. If they remember only the technology, rewrite the opening. Never invent audience feedback.
+
 ## Rehearse the failure
 
 Prepare an honest fallback for the most likely failure, such as a clearly labeled recording of the same run, if allowed. Never present a replay as live. For asynchronous review, ensure the first screen communicates value without narration. For Q&A, answer the strongest objection about baseline, novelty, failure mode or sponsor use with a short answer, evidence pointer and limitation. Respect publication boundaries. Do not send or post a draft without authorization.

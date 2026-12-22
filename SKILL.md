@@ -21,6 +21,14 @@ Generate genuinely different approaches to a concrete problem. Start with who ex
 
 For each serious contender, write a one-sentence claim a judge could repeat. Name the nearest alternative, the specific improvement, the artifact that would demonstrate it and the strongest reason to reject it. For sponsor prizes, explain what the sponsor actually enables, what removing it changes, and how to document its contribution. Distinguish planned usage from measured usage.
 
+## Make the user benefit testable
+
+For the finalist, answer five questions in plain language. Who faces this failure today? What does the best existing workaround still get wrong? What difference could someone see in 30 seconds? Who or what can verify that difference independently? Which competing explanation would make the result uninteresting?
+
+Connect the model metric to a task outcome and a cost of getting it wrong. For a creativity tool, count distinct ideas that meet a blinded usefulness threshold at a fixed budget. Randomness alone cannot establish usefulness. For a systems project, distinguish fitting a workload that previously failed from speeding up one that already fit. For basic research, identify the disputed prediction the result would settle.
+
+If a question lacks an answer, propose a cheap test or a narrower claim before recommending expensive work. Preserve unconventional ideas when the evidence can resolve the uncertainty.
+
 ## Try to break the claim
 
 - Compare against the strongest feasible baseline, including a simple solution without the proposed technology. Use the same inputs, budget and evaluation conditions. State what must stay unchanged or improve alongside the headline metric.
