@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hackathon Ideas"
+  short_description: "Choose a hackathon idea and test its weakest claim"
+  default_prompt: "Use $hackathon-ideas to rank project ideas for my event and design the first experiment that could change our choice."
