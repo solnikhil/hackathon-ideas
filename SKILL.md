@@ -41,6 +41,10 @@ If a question lacks an answer, propose a cheap test or a narrower claim before r
 - Example: a faster workflow may move work onto a human. Time the complete task including correction, compare error rates, and show a difficult case alongside the success.
 - Define the cheapest early experiment that could change the recommendation. Specify the input, measurable pass condition, time and cost limit, and action on failure. Label proposed thresholds as targets and justify them. Never present projected results as observed.
 
+## Check outcome quality
+
+Compare the achievable gain on a difficult task with the strongest workaround. Identify a measurable user benefit and a protected behavior. Prefer a narrower defensible gain over a large proxy score when the proxy can improve by degrading quality.
+
 ## Make the decision
 
 Mark ineligible ideas separately. Keep uncertain eligibility conditional. Use published weights when available and show evidence behind ratings. Otherwise compare candidates directly on rubric fit, differentiation, proof strength, feasibility and demonstration clarity. Avoid double-counting or false precision. Show whether a plausible change in one uncertain assumption reverses the ranking. Do not turn scores into win probabilities.

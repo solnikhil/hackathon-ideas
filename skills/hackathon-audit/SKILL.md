@@ -25,6 +25,10 @@ Select the most consequential headline from the first screen or video. Trace it 
 
 For each sponsor claim, link the actual stage, run ID or redacted log, retained output and downstream use. A generation job supports a generation claim. It does not establish where training ran or that the sponsor caused an improvement. When claiming an incremental gain, look for a matched ablation. If evidence falls short, supply exact narrower wording and list every surface needing correction.
 
+## Check outcome quality
+
+Use $quality-gate when available. Verify the primary result and regression evidence independently where possible. Report rerun conditions, discrepancy and scope. Mark missing reproduction unknown. Separate a credible narrow result from broad readiness or claims of no quality loss.
+
 ## Decide whether to freeze
 
 Report blockers first with file or URL, expected versus observed evidence, minimal repair, owner and retest. State which checks did not run. A mandatory unknown prevents a verified all-clear. If time is short, separate readiness uncertainty from the practical decision to submit the best allowed revision on time.

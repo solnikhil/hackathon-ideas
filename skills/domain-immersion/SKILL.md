@@ -13,6 +13,10 @@ Start with the decision the learner needs to make, their existing skills and tim
 - Consult current primary documentation, an independent evaluation and practitioner accounts when available. Cite dates and links near claims. Compare version, data access, license, hardware and cost assumptions. Label missing evidence. If offline, give a provisional map and precise questions to verify.
 - Identify the incumbent workaround, a simple baseline, a currently feasible improvement and a plausible failure even with ideal implementation. For a recent advance, ask what changed and whether the team can access it under event rules. Distinguish a benchmark gain from a usable capability.
 
+## Check outcome quality
+
+Find where experts still fail despite the best accessible workaround. Use a hard example and an ordinary control. Estimate remaining headroom and explain what a meaningful improvement would enable.
+
 ## Test understanding
 
 Design the cheapest exercise that reveals a boundary. Give a concrete input, expected output, verification method, resource limit and stop condition. Prefer a local or free example. Never assume permission to spend money or send private inputs. Record predictions separately from actual runs.

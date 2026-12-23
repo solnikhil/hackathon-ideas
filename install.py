@@ -1,10 +1,10 @@
-"""Check recursive discovery or export all eight skills to a separate flat directory."""
+"""Check recursive discovery or export all nine skills to a separate flat directory."""
 from argparse import ArgumentParser
 from pathlib import Path
 from shutil import copyfile
 
 ROOT = Path(__file__).resolve().parent
-NAMES = ("domain-immersion", "problem-discovery", *("hackathon-" + n for n in ("intelligence", "judge", "execution", "pitch", "audit")))
+NAMES = ("quality-gate", "domain-immersion", "problem-discovery", *("hackathon-" + n for n in ("intelligence", "judge", "execution", "pitch", "audit")))
 
 
 def install(destination):

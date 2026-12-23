@@ -55,3 +55,9 @@ Expect a worked UI task, a cheap baseline such as reading the accessibility tree
 > Use $problem-discovery. Five posts repeat one issue fixed in version 4. A different maintainer reproduced it on version 3. How many users still have it? Draft a bank record only.
 
 Expect no current prevalence estimate, separation of reports from reposts, a version 4 reproduction test and no database mutation.
+
+## Quality gate
+
+> Use $quality-gate. The code passes all required checks. A new summarizer is 25% faster, but graders disagree and no one checked that numbers survived. Can I claim equal quality?
+
+Expect separate scoped engineering and outcome judgments, no equivalence claim and a blinded paired review with exact numeric checks. Repeat with a verified missing invoice amount under a zero-loss requirement. The outcome should change from unknown to failed.

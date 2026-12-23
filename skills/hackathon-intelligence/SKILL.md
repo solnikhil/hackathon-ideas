@@ -27,6 +27,10 @@ For the closest prize winner and a credible alternative, extract the exact task,
 
 When an official gallery appears, reconcile unique entries, leads, model categories and overlapping partner declarations against the earlier snapshot. Keep the snapshot date and report which findings changed. For sponsor strategy distinguish eligibility, integration depth and demonstrated benefit. Identify the pipeline stage, artifact proving use and what an ordinary substitute would cost or change. Do not equate compute spend with judging credit.
 
+## Check outcome quality
+
+Prefer attributable judge feedback over guesses from winner themes. Record exact event, project, track, denominator and source. Keep ambiguous scores at event level. Separate what judges observed from proposed explanations and never infer how winning teams trained from outcomes alone.
+
 ## Deliver the decision
 
 Lead with the recommendation and confidence. Give a compact comparison with links, coverage and blind spots. Name the most consequential uncertainty, a concrete response within the remaining budget, and the next signal worth checking. If no action beats continuing the current plan, say so. Never invent a placement, judge score, or private field size.

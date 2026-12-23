@@ -27,6 +27,10 @@ When the format permits, make the first 30 seconds stand alone. Show one input, 
 
 Translate a proxy into a user benefit only if measured. A shorter answer does not prove lower end-to-end cost. A simulated time saving is still simulated. If a reviewer is available, ask them to restate the user, change and proof without prompting. If they remember only the technology, rewrite the opening. Never invent audience feedback.
 
+## Check outcome quality
+
+Show the hard case, baseline, absolute improvement and a protected measure side by side. State the scope of any independent rerun. If quality fell or evaluators disagreed, explain the tradeoff before claiming a general improvement.
+
 ## Rehearse the failure
 
 Prepare an honest fallback for the most likely failure, such as a clearly labeled recording of the same run, if allowed. Never present a replay as live. For asynchronous review, ensure the first screen communicates value without narration. For Q&A, answer the strongest objection about baseline, novelty, failure mode or sponsor use with a short answer, evidence pointer and limitation. Respect publication boundaries. Do not send or post a draft without authorization.

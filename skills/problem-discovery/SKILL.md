@@ -19,6 +19,10 @@ Compare severity, recurrence, workaround cost, user access, ability to verify su
 
 For each finalist propose a neutral question about the last occurrence, an observable behavior, a baseline and a time-boxed test. Set pass and stop conditions before testing. Example: ask a maintainer to walk through their last incorrect review warning. If existing tests already settle every case cheaply, park that segment. Do not contact people without permission.
 
+## Check outcome quality
+
+Tie severity to an observable loss per incident and recurrence. Keep unknowns explicit. Record what must stay intact, such as valid edits or response quality, and the cheapest way to detect harm.
+
 ## Maintain the bank
 
 When asked to save, inspect the specified database schema and existing records first. Match by workflow and failure, append dated evidence to existing records and preserve manual decisions. Do not write to an ambiguous destination. Otherwise return paste-ready records.

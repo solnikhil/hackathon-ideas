@@ -25,6 +25,10 @@ Before the largest training run or integration, run the simplest credible workar
 
 Keep development examples separate from an untouched challenge set. Split by the source of likely leakage, such as author, repository, template family or recording session. For synthetic training, budget for consented real inputs or an independently constructed test. Record which examples informed design changes. If the final set is reused for tuning, label it development evidence and reserve a fresh check. Capture the sponsor step and a fallback during the run.
 
+## Check outcome quality
+
+Run a fixed development regression suite at each serious checkpoint. Track task gain, cost and quality by slice, including output length and grader disagreement where relevant. Keep a last known good revision. Use $quality-gate before scaling and reserve fresh data for final verification.
+
 ## Replan on evidence
 
 At each checkpoint compare remaining critical path with time to freeze. Example: with 95 minutes left, a 40-minute release window and a 60-minute run, the run is already too late. Preserve the verified revision. If a test fails, isolate the cause and choose between a bounded retry, simpler method or narrower claim. Cut optional breadth before sacrificing required evidence. Keep a tested fallback independent of fragile live services.

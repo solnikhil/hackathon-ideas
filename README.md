@@ -1,6 +1,6 @@
 # Hackathon Ideas
 
-Eight independent agent skills for going from an event brief to a verified submission. Start with the decision you need to make. Each skill works on its own.
+Nine independent agent skills for going from an event brief to a verified submission. Start with the decision you need to make. Each skill works on its own.
 
 | Skill | Example request |
 | --- | --- |
@@ -12,10 +12,11 @@ Eight independent agent skills for going from an event brief to a verified submi
 | [`$hackathon-judge`](skills/hackathon-judge/SKILL.md) | Review this public demo against the attached rubric. What would cost us points even if the code works? |
 | [`$hackathon-pitch`](skills/hackathon-pitch/SKILL.md) | Write a 90-second demo with 15 seconds of silent interaction and a fallback if the API fails. |
 | [`$hackathon-audit`](skills/hackathon-audit/SKILL.md) | Check the submitted revision against the rules. Separate verified passes, blockers and missing evidence. |
+| [`$quality-gate`](skills/quality-gate/SKILL.md) | Is this release safe to ship, and which outcome claims can we defend? |
 
-## Install all eight
+## Install all nine
 
-For Codex with recursive skill discovery, clone once. All eight skills live in this checkout.
+For Codex with recursive skill discovery, clone once. All nine skills live in this checkout.
 
 **Windows PowerShell**
 
@@ -31,7 +32,7 @@ git clone https://github.com/solnikhil/hackathon-ideas.git ~/.agents/skills/hack
 
 Start a fresh session. To update, run `git pull --ff-only` inside the checkout. If you ran the original installer, run `python install.py` there to list possible duplicate sibling folders. Compare those with the corresponding folders under `skills/`, preserve any edits and move obsolete copies outside the discovery tree.
 
-For clients requiring a flat directory, clone outside the discovery tree and run `python install.py --dest PATH_TO_SKILLS` with Python 3.9+. This exports all eight skills, skips identical files and refuses to overwrite differing copies. To install one skill, copy its SKILL.md and agents directory only.
+For clients requiring a flat directory, clone outside the discovery tree and run `python install.py --dest PATH_TO_SKILLS` with Python 3.9+. This exports all nine skills, skips identical files and refuses to overwrite differing copies. To install one skill, copy its SKILL.md and agents directory only.
 
 ## Using the toolkit
 

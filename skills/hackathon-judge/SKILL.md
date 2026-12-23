@@ -27,6 +27,10 @@ Write three lines for the decisive claim: what was measured, what the team concl
 
 Ask what decision a real user can now make differently. For a synthetic benchmark, separate within-generator improvements from transfer to new sources and actual users. For sponsor credit, distinguish a documented pilot from a dependency of the evaluated workflow. Classify the biggest gap as missing capability, missing evidence or buried evidence. Recommend building, testing or surfacing it respectively. Do not prescribe presentation polish for a failed test.
 
+## Check outcome quality
+
+Assess engineering and outcome independently. Challenge apparent improvements with strong baselines, difficult slices, repeat variation and quality regressions. Reduce credit only under applicable criteria. Distinguish inconsistent evidence from measured harm. A clean implementation cannot substantiate a weak result.
+
 ## Return a verdict
 
 Give a decision per eligible prize, confidence, and the decisive evidence. Rank fixes by likely rubric improvement, effort, regression risk and time left. Specify a verification test and a stopping condition for the top fix. If the issue is presentation, show what to surface. If the evidence undermines the claim, recommend a narrower claim or a new test. Respect a frozen submission.
