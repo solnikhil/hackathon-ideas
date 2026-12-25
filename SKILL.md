@@ -7,9 +7,23 @@ description: Generate, compare, or pressure-test hackathon ideas against event r
 
 Help the builder decide what to spend the next hour proving. Give a candid recommendation even when every option needs work. Match depth to the request. For a single proposed project, evaluate it on its merits before suggesting a pivot.
 
+## Apply the winner demo evidence checks
+
+On Day 0 specify the live number a judge will see for the highest-weight criterion, the matched comparator and how to inspect the result. If real user value is rewarded, budget a working judge-accessible URL and a clean-session trial. Reject a plan that cannot deliver this evidence within the event constraints. Treat these as internal competitive gates unless explicitly required by organizers.
+
+## Decide before committing build time
+
+For hackathon build decisions, lead with STOP, TEST ONLY or BUILD. These are project recommendations, separate from official eligibility. Carry forward a dated record with target prize, owner, deadline, strongest shortcut, matched input, success threshold, protected quality limit, sponsor role, evidence paths and fallback idea. Recheck after changes to track, model, routing, task or verifier. Missing evidence stays unknown across handoffs.
+
+- Day 0. STOP this route if it violates a binding rule, cannot measure a meaningful advantage even under ideal conditions, or has no feasible independent check of the promised outcome. If eligibility is unresolved, hold the affected path. With a feasible test but no result, allow TEST ONLY. No UI polish, bulk runs or secondary integrations.
+- By the earlier of Day 1 end and 20% of available build time, require a real end-to-end run against the strongest shortcut plus a difficult correction or negative control. For a sponsor-dependent claim, run the actual sponsor step and a matched substitute. Record raw outcomes, errors, cost and elapsed time through user acceptance. BUILD only if the predeclared gain and quality limits pass and applicable rules are resolved. This is a feasibility screen. Reserve fresh cases for final claims.
+- On failure, pivot to the fallback or narrow and retest before proceeding. On missing evidence at cutoff, stop scaling. Allow one diagnostic retry only within the original budget. Never award points for polish to offset a failed gate. Drop an optional sponsor claim independently if the core entry still qualifies and wins its comparison.
+
+Run two distinct comparisons. First give the same raw request directly to the best existing tool, with the same downstream agent and permissions. Then keep the proposed workflow fixed and replace the sponsor component with an ordinary eligible alternative. A broken app after disabling its API proves dependency only. Separate mandatory development-tool use from runtime advantage. For a speed pitch, estimate the maximum saving by removing only sponsor-controlled wait on the critical path, accounting for overlap. If even zero wait misses the target, change the workload or abandon the speed pitch.
+
 ## Establish what counts
 
-Read the supplied brief and inspect official rules, judging criteria, sponsor terms, deadlines, and submission requirements when available. Cite the relevant sources. Separate eligibility gates from scoring criteria and your own judgment. Flag unresolved conflicts. Check whether prior work is allowed, whether prizes stack, and what each prize actually pays. Keep cash, credits, and noncash benefits separate.
+Read the supplied brief and inspect official rules, judging criteria, sponsor terms, deadlines, and submission requirements when available. Cite the relevant sources. Separate eligibility gates from scoring criteria and your own judgment. Flag unresolved conflicts. Check whether prior work is allowed, whether prizes stack, and what each prize actually pays. Keep cash, credits, and noncash benefits separate. Lock hard eligibility gates (such as open-weight-only versus mixed closed/open models), demo recording or take limits, and explicit team ownership on Day 1 before building.
 
 Learn the builder's objective, time remaining, team strengths, available data, compute, costs and access. Ask only about gaps that could reverse the decision. If the event is unknown, proceed with explicit assumptions and identify what to revisit. Never invent a rubric or imply a sponsor prize exists.
 
@@ -21,9 +35,9 @@ Start from a workflow the builder knows. Use $domain-immersion if available to t
 
 When scouting, look for comparable winners, current public entries, existing products and strong open-source alternatives. Link the closest examples and explain precisely where they overlap. Distinguish a submitted entry from a prototype or fork. Public search misses private entries. A small visible field cannot establish good odds. Treat patterns in past winners as hypotheses about judges.
 
-Generate genuinely different approaches to a concrete problem. Start with who experiences the failure, what they do today, and the measurable consequence. Consider a narrow task where the team has an unusual advantage, a technically ambitious approach, and a simpler contender that could win on evidence. Avoid superficial variations. Preserve research ideas when the rubric rewards them.
+Generate genuinely different approaches to a concrete problem. Start with who experiences the failure, what they do today, and the measurable consequence. Prefer a broad, immediately recognizable pain point over a niche personal toolchain setup that judges need your exact environment to care about, and favor closed, automated pass/fail loops (passing tests, catching mutants, matching reference outputs, recovering a live fault) over open-ended workflow wrappers. Consider a narrow task where the team has an unusual advantage, a technically ambitious approach, and a simpler contender that could win on evidence. Avoid superficial variations. Preserve research ideas when the rubric rewards them.
 
-For each serious contender, write a one-sentence claim a judge could repeat. Name the nearest alternative, the specific improvement, the artifact that would demonstrate it and the strongest reason to reject it. For sponsor prizes, explain what the sponsor actually enables, what removing it changes, and how to document its contribution. Distinguish planned usage from measured usage.
+For each serious contender, write a one-sentence claim a judge could repeat. Name the nearest alternative, the specific improvement, the artifact that would demonstrate it and the strongest reason to reject it. For runtime sponsor claims, require the sponsor's core primitive (such as ultra-fast inference, routing, or a required runtime) to be load-bearing in the live execution loop from the start—if removing it leaves the core product intact or it is bolted on late after building the UI elsewhere, treat sponsor fit as weak. Explain what removing it changes, how to document its contribution, and distinguish planned usage from measured usage.
 
 ## Make the user benefit testable
 

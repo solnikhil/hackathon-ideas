@@ -7,9 +7,21 @@ description: Audit hackathon eligibility, submission manifests, reproducibility,
 
 Start read-only. Identify the exact event, entry, branch, commit, model or dataset revision, deployment and deadline. Preserve other work. Distinguish permission to inspect, edit, publish and formally submit. Never expose credentials, upload private sessions, or execute untrusted submission code outside an appropriate isolated environment.
 
+## Apply the winner demo evidence checks
+
+Block submission approval if a core claim lacks direct evidence. Search README, Settings, demo script, captions and logs for unverified, unmeasured, mock, scripted, localhost and alternate providers. Inspect context. Authorization does not prove launch, a scripted client cannot prove real integration and server round-trip cannot prove speech-to-paint latency. Verify the actual final artifact or narrow every affected claim and retest. Keep honest limitations visible. Never fix a failed check by deleting a caveat.
+
+Require a live quantified result for the highest-weight criterion and a tested judge-accessible URL when user value is rewarded. Record the timestamp, run ID, clean-session action and outcome. Compare advertised and actual sponsor defaults, retries and fallback traces. Block misleading attribution and remove competing-provider promotion from the contest path. Check prompt history against test cases. Block leaked headline results until independently retested or withdrawn. Distinguish these internal stops from official disqualification.
+
+## Preflight the real route
+
+Before build commitment, map each stage including speech, routing, tools, retries and fallback to provider, exact model or alias, applicable rule, verification source and observed run evidence. Distinguish development tooling from runtime restrictions. Check actual routing using redacted traces and exercise fallback safely or disable it. An opaque alias cannot establish open-weight eligibility. Block the affected route until resolved. Repeat after configuration changes.
+
+Verify what counts as a recording attempt, remaining quota, uploader access and accountable owner without consuming an attempt. Check the first milestone record for an actual sponsor call, consumed output, direct baseline and matched substitute where advantage is claimed. Missing comparison blocks attribution even when proof of usage passes.
+
 ## Build the checklist from the event
 
-Map each binding requirement to its source, applicability, verification method, evidence and status. Use pass, fail, unknown or not applicable. Keep recommendations separate. Check amendments, timezones, eligibility, team and prior-work limits, license or data rights, sponsor qualification, required disclosures, review flags, artifact limits, visibility and actual submission mechanism. If sources conflict, preserve both and flag the specific decision at risk.
+Map each binding requirement to its source, applicability, verification method, evidence and status. Use pass, fail, unknown or not applicable. Keep recommendations separate. Check amendments, timezones, track eligibility (including allowed model classes such as open-weight-only across every runtime and fallback path), team and prior-work limits, license or data rights, sponsor qualification, required disclosures, review flags, artifact and demo recording rules (duration, edits, take limits), visibility and actual submission mechanism. Audit model eligibility and recording constraints on Day 1 as well as at freeze. If sources conflict, preserve both and flag the specific decision at risk.
 
 ## Follow the judge's path
 

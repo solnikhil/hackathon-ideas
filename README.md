@@ -40,4 +40,4 @@ Provide the event rules, team constraints and current artifacts. For a second op
 
 These are instructions for an agent. Live research, command execution and anonymous checks depend on its tools and permissions. Treat estimates as estimates. Neither a competitor scan nor a mock review establishes your actual rank.
 
-See [evaluation scenarios](EVALUATIONS.md) for examples of how to test the skills on a new agent.
+See [evaluation scenarios](EVALUATIONS.md) for examples of how to test the skills on a new agent, and [post-mortems](postmortems/README.md) for logged event retrospectives and durable rules folded back into the skills.

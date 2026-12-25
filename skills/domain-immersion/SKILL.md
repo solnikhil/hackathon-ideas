@@ -7,6 +7,10 @@ description: Learn an unfamiliar field quickly for a project or hackathon. Use f
 
 Start with the decision the learner needs to make, their existing skills and time budget. Use known context. If the field is broad, pick one representative workflow and explain the choice. Deliver a useful first pass even with incomplete context.
 
+## Locate the actual delay
+
+Trace one sourced task from request to accepted result. Separate human input, model wait, external execution, review and rework. Mark overlapping stages and unknown durations. Ask who owns the final error and what would still take time with instant inference. Hand off the bottleneck and a real failure example. Without evidence of the constraint, keep the speed hypothesis unverified.
+
 ## Learn by tracing a task
 
 - Map a familiar task to the unfamiliar domain. Follow one example from raw input through each decision, tool and handoff to a verifiable output. Teach only the vocabulary needed for that example. Distinguish what a practitioner does from what the proposed technology automates.

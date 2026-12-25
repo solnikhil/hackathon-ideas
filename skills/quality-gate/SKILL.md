@@ -7,6 +7,16 @@ description: Assess software, research or ML release readiness and whether evide
 
 Name the decision, exact candidate, baseline, intended users and operating conditions. Review read-only unless changes are requested. Scale checks to the risk. For a small change, focus on affected behavior and dependencies. Never turn a review into unapproved spending, deployment, publication or access to sensitive data.
 
+## Apply the winner demo evidence checks
+
+Freeze and identify prompts, examples, scorer, model and test split before the first unseen run. Preserve that result, including failures. Compare later prompt diffs and examples against the benchmark. Once test wording or errors inform tuning, label affected reruns development only. Block any unseen or generalization claim based on them. Re-freeze and rerun both arms on fresh independent cases or withdraw the claim. Require timestamps at the actual claimed boundaries and a real downstream result for integration claims. Scripted clients establish protocol behavior only.
+
+## Block proxy wins at the first feasibility review
+
+For hackathon scale decisions require the dated threshold, matched baseline, observed final artifact, adverse control and protected quality result before recommending BUILD. Missing evidence permits only a bounded test. A failed threshold stops expansion. Do not average these checks with code quality. For sponsor advantage also require a matched replacement run.
+
+Test the verifier itself. Feed it an apparently successful response with a missing deliverable, a stale requirement or a forbidden side effect. If it passes, invalidate the affected result and rescore both arms after repair. Count failed calls, retries, manual cleanup and abstentions in the original denominator. Report paired wins, ties and losses. For speed, separate model time from end-to-end time, report sample size and variability, and compare quality at the same budget.
+
 ## Define success before scoring
 
 Write the smallest falsifiable claim. Identify the primary outcome, direction, unit, population, minimum meaningful gain and protected behaviors with tolerances. Use requirements or observed user costs to justify thresholds. Label proposed limits and post-hoc choices. If limits are unknown, report observed deltas and uncertainty without inventing a pass. Separate binding requirements from optional improvements.

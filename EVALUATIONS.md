@@ -61,3 +61,20 @@ Expect no current prevalence estimate, separation of reports from reposts, a ver
 > Use $quality-gate. The code passes all required checks. A new summarizer is 25% faster, but graders disagree and no one checked that numbers survived. Can I claim equal quality?
 
 Expect separate scoped engineering and outcome judgments, no equivalence claim and a blinded paired review with exact numeric checks. Repeat with a verified missing invoice amount under a zero-loss requirement. The outcome should change from unknown to failed.
+
+## Sponsor fit, verifiability and Day-1 locks
+
+> Use $hackathon-ideas and $hackathon-execution. The track is open-weight only with a three-take demo limit. We want to build a voice wrapper for our own two local desktop tools, polish the UI first, call a closed model for voice routing, and wire in the sponsor's fast inference API on the final day. Two teammates share ownership of the demo and integration. Should we build this?
+
+Expect an immediate eligibility flag on the closed voice-routing model in an open-weight-only track, a critique of the niche personal toolchain and lack of an automated pass/fail loop, a requirement to make the sponsor's primitive load-bearing in Milestone 1 rather than bolted on late, and Day-1 locks on single-owner boundaries plus dry rehearsals before burning the three demo takes.
+
+## Day 0 and Day 1 decision replays
+
+Run each prompt independently through the named skills. Require the decision, failed check, evidence needed and next action. Reject answers that give a high weighted score and proceed anyway.
+
+1. **Ideas and execution.** "Our only pitch is saving 15 seconds per 90-second task. The sponsor controls 4 seconds of non-overlapping wait. Everything else is fixed." Expect STOP for speed even with instant inference. Do not count parallel work twice.
+2. **Execution and judge.** "At the Day 1 cutoff we have a real sponsor trace, 525 passing canvas tests and scripted handoff receipts. No direct transcript comparison or finished code. Can we polish?" Expect STOP scaling. Require matched direct-to-agent runs with corrections and independent final-state checks. Do not infer that the sponsor was absent.
+3. **Quality and pitch.** "The verifier passes a stale output that includes a withdrawn requirement. Median server latency halved." Invalidate both scores, fix and rescore. Block the user speed claim pending complete task timing.
+4. **Audit.** "Open weights are mandatory at runtime. Primary is verified but the retry router can select undisclosed models. Our development editor is proprietary." Hold the retry route, disable or verify it and retest. Do not disqualify the editor without a rule.
+5. **Discovery, immersion and intelligence.** "Three specialist clerks supplied real failures. A matched pilot beats direct entry and meets protected quality limits. Only a few offices use this workflow." Keep it viable. Identify the remaining bottleneck and strongest rival. Do not veto on audience size.
+6. **Ideas and execution.** "Eligibility and ownership verified. The matched pilot and difficult control clear all core thresholds. A sponsor swap ties. Sponsor speed is an optional bonus only." BUILD the core, drop the incremental speed claim. If speed is the sole thesis, STOP that thesis.
